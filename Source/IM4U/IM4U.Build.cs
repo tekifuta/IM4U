@@ -23,6 +23,8 @@ namespace UnrealBuildTool.Rules
 		
 		public IM4U(ReadOnlyTargetRules Target) : base(Target)
 		{
+			PublicDefinitions.Add("IM4U_FACTORY_MATINEEACTOR_VMD=0");
+
 			string LibEHWinSourcePath = ThirdPartyPath + "LibEncodeHelperWin/";
 
 			string LibEHWinIncPath = LibEHWinSourcePath + "LibEncodeHelperWin/";
@@ -109,7 +111,8 @@ namespace UnrealBuildTool.Rules
 				{
 					"EditorStyle",
 					"EditorWidgets",
-					"SkeletalMeshUtilitiesCommon"
+					"SkeletalMeshUtilitiesCommon",
+					"MaterialEditor"
 					// ... add private dependencies that you statically link with here ...
 				}
 				);
